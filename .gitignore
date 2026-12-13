@@ -1,0 +1,12 @@
+# Credenciales y variables de entorno
+.env
+*.json
+*credentials*
+*service-account*
+
+# Artefactos generados localmente
+backend/
+frontend/
+__pycache__/
+node_modules/
+.DS_Store
