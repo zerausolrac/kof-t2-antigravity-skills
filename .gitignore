@@ -10,3 +10,4 @@ frontend/
 __pycache__/
 node_modules/
 .DS_Store
+src/data/*.csv 
